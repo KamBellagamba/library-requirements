@@ -1,4 +1,4 @@
-# Requirements Traceability Matrix (baseline v1.0)
+# Requirements Traceability Matrix (baseline v1.1)
 
 | Req ID | Source | Description | Design | Code | Test | Status |
 |---|---|---|---|---|---|---|
@@ -9,3 +9,4 @@
 | REQ-006 | Policy document | 14-day loan period | DES-04 | borrow.js | TC-012 | In Dev |
 | REQ-007 | Workshop | Fine with grace period | DES-05 | | | In Design |
 | REQ-009 | Student survey | Reserve a book | | | | Approved |
+| REQ-014 | CR-012 | Borrow e-books | DES-09 | ebook.js | TC-031 | Approved |
