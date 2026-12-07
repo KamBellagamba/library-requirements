@@ -5,6 +5,7 @@
 |---|---|---|---|---|
 | 0.1 | 03-Jan | Muhammad Kamran Khan |  | Initial draft |
 | 1.0 | 20-Jan | Muhammad Kamran Khan | Library Director | Baseline approved |
+| 1.1 | 12-Feb | Muhammad Kamran Khan | Library Director | Added REQ-014 (CR-012) |
 
 ## Requirements
 | ID | Requirement | MoSCoW | Source | Acceptance criteria | Status |
@@ -22,3 +23,4 @@
 | REQ-011 | The system shall display search results within 3 seconds for 95% of queries on a catalogue of up to 50,000 records. | Should | Workshop with IT team | Load test: 95th percentile is 3 seconds or less. | Approved |
 | REQ-012 | The system shall suggest up to 5 books based on a member's borrowing history. | Could | Workshop | Suggestions exclude books already borrowed. | Approved |
 | REQ-013 | The system shall provide a native mobile app. | Won't (this release) | Student survey | Not applicable: deferred. | Deferred |
+| REQ-014 | The system shall allow a registered member to borrow e-books. | Should | CR-012 | A member can open a borrowed e-book for 14 days, then access expires. | Proposed |
